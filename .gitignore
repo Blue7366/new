@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Frontend and TypeScript build output
+.next/
+dist/
+build/
+out/
+
+# .NET build output
+bin/
+obj/
+
+# Local runtime and generated data
+logs/
+*.log
+*.pid
+*.tmp
+*.cache
+
+# Editor and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+appsettings.json
+appsettings.*.json
+config.json
+config.json.bak
+.env
+.env.*
+*.pem
+*.key
+
+# Keep example configs tracked
+!*.example.json

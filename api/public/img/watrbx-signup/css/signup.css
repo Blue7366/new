@@ -1,0 +1,418 @@
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body.watrbx-signup-page {
+    background: url("/img/watrbx-signup/images/hero-bg.jpg") center top / cover no-repeat fixed;
+    color: #191919;
+    font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    overflow-x: hidden;
+}
+
+.rbx-header {
+    background: rgba(20, 45, 52, 0.95);
+    border: 0;
+    box-shadow: none;
+    height: 68px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 20;
+}
+
+.rbx-header .container-fluid {
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+    gap: 28px;
+    height: 68px;
+    margin: 0 auto;
+    max-width: 1180px;
+    padding: 0 10px;
+}
+
+.navbar-brand {
+    color: #fff;
+    display: inline-flex;
+    height: 42px;
+    line-height: 42px;
+    margin-left: -58px;
+    text-decoration: none;
+}
+
+.navbar-brand img {
+    display: block;
+    height: 42px;
+    width: 42px;
+}
+
+.rbx-navbar {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.rbx-navbar a,
+.rbx-navbar-right a {
+    color: #fff;
+    font-size: 17px;
+    line-height: 68px;
+    text-decoration: none;
+}
+
+.rbx-navbar a.active {
+    border-bottom: 2px solid #fff;
+    padding-bottom: 10px;
+}
+
+.rbx-navbar a:hover,
+.rbx-navbar-right a:hover {
+    color: #fff;
+}
+
+.rbx-navbar-right {
+    margin-left: auto;
+    transform: translateX(58px);
+}
+
+.top-login {
+    align-items: flex-start;
+    display: grid;
+    column-gap: 7px;
+    row-gap: 1px;
+    grid-template-columns: 190px 190px 86px;
+    padding-top: 17px;
+}
+
+.top-login input {
+    border: 0;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 14px;
+    height: 32px;
+    padding: 6px 11px;
+}
+
+.top-login button {
+    background: #00b259;
+    border: 0;
+    border-radius: 3px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    height: 32px;
+    font-weight: 600;
+}
+
+.top-login a {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    grid-column: 1 / span 2;
+    line-height: 14px;
+    margin-top: -1px;
+    text-decoration: none;
+}
+
+.SystemAlert {
+    margin-top: 44px;
+}
+
+.rbx-alert-info {
+    background: #008000;
+    color: #fff;
+    font-size: 14px;
+    line-height: 32px;
+    min-height: 32px;
+    text-align: center;
+}
+
+.signup-hero {
+    background: url("/img/watrbx-signup/images/hero-bg.jpg") center top / cover no-repeat;
+    box-sizing: border-box;
+    min-height: 100vh;
+    padding: 108px 18px 0;
+    position: relative;
+}
+
+.signup-shell {
+    display: grid;
+    gap: 22px;
+    grid-template-columns: minmax(420px, 1fr) 464px;
+    margin: 0 auto;
+    max-width: 1160px;
+}
+
+.signup-copy {
+    color: #fff;
+    padding-top: 132px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.28);
+}
+
+.main-logo-image {
+    display: block;
+    height: auto;
+    margin: 0 0 0 96px;
+    max-width: 468px;
+    width: 66%;
+}
+
+.tagline {
+    background: rgba(0, 0, 0, 0.64);
+    display: inline-block;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 1.15;
+    margin: -5px 0 0 104px;
+    padding: 11px 15px 14px;
+}
+
+.signup-or-log-in {
+    background: rgba(238, 248, 251, 0.88);
+    border-radius: 0;
+    box-shadow: none;
+    box-sizing: border-box;
+    padding: 18px 16px 24px;
+}
+
+.signup-or-log-in h3 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 17px;
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.rbx-form-group {
+    margin-bottom: 10px;
+}
+
+.form-control,
+.rbx-input-field,
+.rbx-select {
+    border: 1px solid #b8b8b8;
+    border-radius: 0;
+    box-sizing: border-box;
+    color: #191919;
+    font: inherit;
+}
+
+.signup-input-area > .rbx-form-group > .form-control {
+    border-radius: 4px;
+    height: 47px;
+    padding: 8px 14px;
+    width: 100%;
+}
+
+.fake-input-lg {
+    background: #fff;
+    border-radius: 4px;
+    min-height: 43px;
+    padding: 0;
+}
+
+.inline-row {
+    align-items: center;
+    display: grid;
+    grid-template-columns: 124px 1fr;
+}
+
+.gender-row {
+    min-height: 45px;
+}
+
+.birthday-label,
+.fake-input-lg label {
+    color: #393b3d;
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+    padding-left: 14px;
+}
+
+.birthday-selects {
+    display: grid;
+    gap: 0;
+    grid-template-columns: 1fr 0.8fr 0.9fr;
+}
+
+.rbx-select {
+    background: #fff;
+    border-width: 0 0 0 1px;
+    height: 43px;
+    padding: 5px 12px;
+    width: 100%;
+}
+
+.gender-picker {
+    display: flex;
+    gap: 28px;
+}
+
+.gender-circle {
+    align-items: center;
+    background: #e9e9e9;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    height: 30px;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    width: 30px;
+}
+
+.gender-circle.selected-gender {
+    box-shadow: 0 0 0 2px #00a2ff;
+}
+
+.cover-sprite.gender {
+    background-repeat: no-repeat;
+    display: block;
+    height: 26px;
+    margin: 3px 9px;
+}
+
+.cover-sprite.female {
+    background-image: url("/img/watrbx-signup/images/female.png");
+    background-position: 6.75px 0;
+    margin-left: 0;
+    width: 28px;
+}
+
+.cover-sprite.male {
+    background-image: url("/img/watrbx-signup/images/male.png");
+    background-position: 8px 0;
+    margin-left: 0;
+    width: 28px;
+}
+
+.gender-circle.selected-gender[name="genderFemale"] {
+    background-color: #fff;
+    border: 1px solid #fd8192;
+}
+
+.gender-circle.selected-gender[name="genderFemale"] .cover-sprite.female {
+    background-position: -24px 0;
+}
+
+.gender-circle.selected-gender[name="genderMale"] {
+    background-color: #fff;
+    border: 1px solid #66c7ff;
+}
+
+.gender-circle.selected-gender[name="genderMale"] .cover-sprite.male {
+    background-position: -22px 0;
+}
+
+.rbx-btn-primary-md {
+    background: #02b757;
+    border: 1px solid #009b49;
+    border-radius: 3px;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    height: 42px;
+    margin-top: 12px;
+    width: 100%;
+}
+
+.rbx-btn-primary-md:hover {
+    background: #00a84f;
+}
+
+.rbx-btn-primary-md:disabled {
+    background: #9fcfb5;
+    cursor: not-allowed;
+}
+
+.rbx-control-label,
+.input-validation {
+    font-size: 13px;
+    line-height: 18px;
+    margin: 4px 0 0;
+    min-height: 18px;
+}
+
+.rbx-text-danger,
+.text-danger {
+    color: #b00000;
+}
+
+.rbx-alert-warning {
+    background: #f4e6a1;
+    border: 1px solid #b8a449;
+    color: #393b3d;
+    margin-top: 10px;
+    padding: 8px 10px;
+}
+
+.signup-note {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.35;
+    margin: 0 0 12px;
+    text-align: center;
+}
+
+.signup-note a {
+    color: #0055b8;
+}
+
+@media (max-width: 800px) {
+    .rbx-navbar,
+    .top-login {
+        display: none;
+    }
+
+    .signup-hero {
+        padding-top: 90px;
+    }
+
+    .signup-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .signup-copy {
+        padding-top: 0;
+        text-align: center;
+    }
+
+    .main-logo-image {
+        margin: 0 auto 20px;
+        max-width: 300px;
+    }
+
+    .signup-copy h1 {
+        font-size: 34px;
+    }
+
+    .signup-copy p {
+        font-size: 18px;
+        margin: 0 auto;
+    }
+
+    .signup-or-log-in {
+        margin: 0 auto;
+        max-width: 380px;
+        width: 100%;
+    }
+
+    .tagline {
+        display: none;
+    }
+}

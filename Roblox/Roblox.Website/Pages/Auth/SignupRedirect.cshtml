@@ -1,0 +1,8 @@
+@page "/auth/signup"
+@using Microsoft.AspNetCore.Mvc
+@functions {
+    public IActionResult OnGet()
+    {
+        return Redirect("/" + Request.QueryString);
+    }
+}

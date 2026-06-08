@@ -1,0 +1,10 @@
+{
+  "rcc": "C:\\Users\\elija\\OneDrive\\Desktop\\Zekoro\\RCCService",
+  "authorization": "replace-with-renderer-authorization",
+  "baseUrl": "https://zekoro.org",
+  "rccPort": 64989,
+  "port": 3040,
+  "websiteBotAuth": "replace-with-website-bot-auth",
+  "thumbnailWebsocketPort": 3189,
+  "dockerDisabled": true
+}

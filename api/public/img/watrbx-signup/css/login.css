@@ -1,0 +1,436 @@
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body.watrbx-login-page {
+    background: #fff;
+    color: #343434;
+    font-family: "Source Sans Pro", Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.428;
+}
+
+.legacy-shell {
+    min-height: 100vh;
+}
+
+.legacy-header {
+    background: #0074b8;
+    box-sizing: border-box;
+    height: 40px;
+    width: 100%;
+}
+
+.legacy-nav {
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+    height: 40px;
+    margin: 0;
+    padding: 6px 10px 3px;
+    width: 100%;
+}
+
+.legacy-logo {
+    align-items: center;
+    display: inline-flex;
+    flex: 0 0 auto;
+    height: 30px;
+    margin-right: 26px;
+    text-decoration: none;
+    width: 118px;
+}
+
+.legacy-logo-desktop {
+    background: url("/img/roblox_logo.svg") center / 118px 30px no-repeat;
+    display: block;
+    height: 30px;
+    width: 118px;
+}
+
+.legacy-logo-mobile {
+    background: url("/img/logo_R.svg") center / 30px 30px no-repeat;
+    display: none;
+    height: 30px;
+    width: 30px;
+}
+
+.legacy-links {
+    align-items: center;
+    display: flex;
+    flex: 0 0 31.5%;
+    height: 30px;
+    min-width: 445px;
+}
+
+.legacy-links a,
+.legacy-auth-links a {
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 400;
+    height: 30px;
+    justify-content: center;
+    padding: 4px 9px;
+    text-decoration: none;
+}
+
+.legacy-links a {
+    flex: 0 0 auto;
+    margin-right: 64px;
+    min-width: 76px;
+    width: auto;
+}
+
+.legacy-links a:last-child {
+    margin-right: 0;
+}
+
+.legacy-links a:hover,
+.legacy-auth-links a:hover {
+    background: rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+    color: #fff;
+}
+
+.legacy-search {
+    flex: 0 1 494px;
+    margin: 0 22px 0 0;
+    max-width: 494px;
+    min-width: 300px;
+    position: relative;
+}
+
+.legacy-search input {
+    border: 1px solid #c3c3c3;
+    border-radius: 2px;
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 14px;
+    height: 30px;
+    padding: 3px 36px 3px 12px;
+    width: 100%;
+}
+
+.legacy-search button {
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    height: 30px;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 30px;
+}
+
+.legacy-search button::before {
+    border: 2px solid #111;
+    border-radius: 50%;
+    content: "";
+    height: 14px;
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    width: 14px;
+}
+
+.legacy-search button::after {
+    background: #111;
+    content: "";
+    height: 8px;
+    position: absolute;
+    right: 7px;
+    top: 18px;
+    transform: rotate(-45deg);
+    width: 2px;
+}
+
+.legacy-auth-links {
+    align-items: center;
+    display: flex;
+    flex: 1 1 auto;
+    height: 30px;
+    justify-content: flex-end;
+    gap: 66px;
+}
+
+#Body {
+    background: #fff;
+    box-sizing: border-box;
+    margin: 38px auto;
+    min-height: 420px;
+    padding: 0;
+    width: 970px;
+}
+
+h1 {
+    color: #343434;
+    display: block;
+    font-size: 32px;
+    font-weight: 400;
+    margin: 0 0 18px;
+}
+
+h2 {
+    color: #343434;
+    display: block;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.12;
+    margin: 12px 0 32px;
+}
+
+.divider-bottom {
+    border-bottom: 1px solid #ccc;
+}
+
+.divider-left {
+    border-left: 1px solid #ccc;
+}
+
+#loginarea {
+    display: grid;
+    grid-template-columns: 475px 1fr;
+    min-height: 188px;
+    padding-bottom: 26px;
+}
+
+#leftArea {
+    padding: 0 38px 0 0;
+}
+
+#rightArea {
+    padding: 38px 0 0 46px;
+}
+
+#loginPanel {
+    max-width: 360px;
+}
+
+#logintable {
+    border-collapse: collapse;
+    margin-bottom: 4px;
+}
+
+#logintable td {
+    padding: 0 12px 13px 0;
+    vertical-align: middle;
+}
+
+.form-label {
+    color: #343434;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 86px;
+}
+
+.text-box {
+    border: 1px solid #a7a7a7;
+    box-sizing: border-box;
+    color: #343434;
+    font: inherit;
+    padding: 0 6px;
+}
+
+.text-box-medium {
+    font-size: 13px;
+    height: 25px;
+    line-height: 23px;
+    width: 252px;
+}
+
+#forgotPasswordPanel {
+    float: left;
+    margin-left: 0;
+    padding-top: 1px;
+}
+
+.text-link {
+    color: #0055b3;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+#signInButtonPanel {
+    float: right;
+    margin-right: 0;
+    margin-top: -12px;
+}
+
+.btn-medium {
+    border-radius: 0;
+    border-style: solid;
+    border-width: 1px;
+    box-sizing: border-box;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 400;
+    height: 28px;
+    line-height: 21px;
+    min-width: 84px;
+    padding: 1px 13px 3px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #006dcc;
+    border-color: #0052a3;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #0060b6;
+    text-decoration: none;
+}
+
+.btn-primary:disabled {
+    background: #99c699;
+    border-color: #99c699;
+    cursor: not-allowed;
+}
+
+.FrontPageLoginBox .text {
+    font-size: 12px;
+    margin: 0;
+    text-align: center;
+}
+
+.FrontPageLoginBox .btn-primary {
+    background: #008000;
+    border-color: #006f00;
+    display: block;
+    margin: 0 auto;
+    width: 96px;
+}
+
+.guest-section {
+    border-top: 1px solid #ccc;
+    margin-top: 0;
+    padding-top: 22px;
+}
+
+.guest-section h2 {
+    font-size: 29px;
+    margin: 0 0 16px;
+}
+
+.guest-section p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.btn-small {
+    border-style: solid;
+    border-width: 1px;
+    color: #fff;
+    display: inline-block;
+    font-size: 14px;
+    height: 22px;
+    line-height: 20px;
+    padding: 0 9px;
+    text-decoration: none;
+}
+
+.btn-neutral {
+    background: #006dcc;
+    border-color: #0052a3;
+}
+
+.login-message {
+    background: #fae5e5;
+    border: 1px solid #c00;
+    box-sizing: border-box;
+    color: #111;
+    margin-bottom: 12px;
+    padding: 6px 10px;
+    width: 420px;
+}
+
+.clearFloats {
+    clear: both;
+}
+
+@media (max-width: 800px) {
+    .legacy-nav {
+        padding: 0 8px;
+    }
+
+    .legacy-logo {
+        margin-right: 8px;
+    }
+
+    .legacy-logo {
+        margin-right: 8px;
+        width: 30px;
+    }
+
+    .legacy-logo-desktop,
+    .legacy-search,
+    .legacy-links a:nth-child(n+3) {
+        display: none;
+    }
+
+    .legacy-logo-mobile {
+        display: block;
+    }
+
+    .legacy-links {
+        width: auto;
+    }
+
+    .legacy-links a {
+        margin-right: 4px;
+        min-width: auto;
+    }
+
+    .legacy-auth-links {
+        gap: 4px;
+    }
+
+    .legacy-links a,
+    .legacy-auth-links a {
+        font-size: 14px;
+        padding: 0 8px;
+    }
+
+    #Body {
+        margin: 0;
+        min-height: calc(100vh - 42px);
+        padding: 20px 16px;
+        width: 100%;
+    }
+
+    #loginarea {
+        display: block;
+    }
+
+    #leftArea,
+    #rightArea {
+        padding: 12px 0;
+    }
+
+    #rightArea {
+        border-left: 0;
+        border-top: 1px solid #ccc;
+        margin-top: 20px;
+    }
+
+    #forgotPasswordPanel {
+        margin-left: 0;
+    }
+
+    #signInButtonPanel {
+        float: none;
+        margin: 14px 0 0;
+    }
+}

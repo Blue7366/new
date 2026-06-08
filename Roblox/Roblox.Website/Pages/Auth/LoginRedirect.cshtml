@@ -1,0 +1,13 @@
+@page "/auth/login"
+@using Microsoft.AspNetCore.Mvc
+@functions {
+    public IActionResult OnGet()
+    {
+        return Redirect("/login" + Request.QueryString);
+    }
+
+    public IActionResult OnPost()
+    {
+        return Redirect("/login" + Request.QueryString);
+    }
+}

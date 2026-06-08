@@ -1,0 +1,155 @@
+@page "/"
+@model Roblox.Website.Pages.Auth.Signup
+
+@{
+    Layout = null;
+    var disabled = Model.signupDisabled;
+}
+<!DOCTYPE html>
+<!--[if IE 8]><html class="ie8"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html>
+<!--<![endif]-->
+<head>
+    <title>Sign Up - Zekoro</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,requiresActiveX=true" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/vnd.microsoft.icon" href="/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,500,600,700" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="/img/watrbx-signup/css/signup.css?v=7" />
+</head>
+<body class="watrbx-signup-page" data-performance-relative-value="0.5" data-internal-page-name="NewLogin">
+    <div id="header" class="navbar-fixed-top rbx-header" role="navigation">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="/"><img src="/img/watrbx-signup/images/logo-r.svg" alt="Zekoro" /></a>
+            </div>
+            <ul class="nav rbx-navbar hidden-xs hidden-sm col-md-4 col-lg-3">
+                <li><a class="active" href="https://discord.gg/playzekoro" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            </ul>
+            <div class="navbar-right rbx-navbar-right">
+                <form class="top-login" method="post" action="/login">
+                    <input type="text" name="username" placeholder="Username" />
+                    <input type="password" name="password" placeholder="Password" />
+                    <button type="submit">Log In</button>
+                    <a href="/auth/password-reset">Forgot Username/Password?</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <main class="signup-hero">
+        <div class="signup-shell">
+            <section class="signup-copy">
+                <img id="MainLogoImage" title="Zekoro" class="main-logo-image" src="/img/watrbx-signup/images/main-logo.png" alt="Zekoro" />
+                <p class="tagline">The Game Powered by Players.</p>
+            </section>
+
+            <section class="signup-or-log-in"
+                     data-metadata-params="{&quot;isEligibleForHideAdsAbTest&quot;:&quot;True&quot;}"
+                     data-v2-username-password-rules-enabled="0">
+                <h3 class="text-center">Sign up and start having fun!</h3>
+
+                @if (Model.applicationId != null && Model.invite == null)
+                {
+                    <p class="signup-note">If you already have an account you'd like to reactivate, you can <a href="/login?applicationId=@Model.applicationId">login here</a>.</p>
+                }
+                @if (Model.invite != null)
+                {
+                    <p class="signup-note">You have been invited by <strong>@Model.inviterUsername</strong>.</p>
+                }
+                @if (Model.errorMessage != null)
+                {
+                    <div id="GeneralErrorText" class="input-validation-large rbx-alert-warning rbx-font-bold">@Model.errorMessage</div>
+                }
+
+                <form id="SignupForm" class="signup-container" method="post">
+                    <div class="signup-input-area" name="signupForm" rbx-form-context context="RollerCoaster">
+                        <div class="rbx-form-group">
+                            <input disabled="@disabled" id="Username" name="username" class="form-control rbx-input-field" type="text" tabindex="1" placeholder="Username (3-20 characters, no spaces)" value="@Model.username" />
+                            <p id="UsernameInputValidation" class="rbx-control-label input-validation rbx-text-danger"></p>
+                        </div>
+
+                        <div class="rbx-form-group">
+                            <input disabled="@disabled" id="Password" name="password" class="form-control rbx-input-field" type="password" tabindex="2" placeholder="Password (4 letters, 2 numbers minimum)" />
+                            <p id="PasswordInputValidation" class="rbx-control-label input-validation rbx-text-danger"></p>
+                        </div>
+
+                        <div class="rbx-form-group">
+                            <input disabled="@disabled" id="PasswordConfirm" name="passwordConfirm" class="form-control rbx-input-field" type="password" tabindex="3" placeholder="Confirm Password" />
+                            <p id="PasswordConfirmInputValidation" class="rbx-control-label input-validation rbx-text-danger"></p>
+                        </div>
+
+                        <div class="birthday-container">
+                            <div class="rbx-form-group">
+                                <div class="form-control fake-input-lg inline-row">
+                                    <label class="birthday-label">Birthday:</label>
+                                    <div class="birthday-selects">
+                                        <select disabled="@disabled" class="rbx-input-field rbx-select" id="MonthDropdown" tabindex="4" name="birthdayMonth">
+                                            <option value="" disabled selected>Month</option>
+                                            <option value="Jan">January</option>
+                                            <option value="Feb">February</option>
+                                            <option value="Mar">March</option>
+                                            <option value="Apr">April</option>
+                                            <option value="May">May</option>
+                                            <option value="Jun">June</option>
+                                            <option value="Jul">July</option>
+                                            <option value="Aug">August</option>
+                                            <option value="Sep">September</option>
+                                            <option value="Oct">October</option>
+                                            <option value="Nov">November</option>
+                                            <option value="Dec">December</option>
+                                        </select>
+                                        <select disabled="@disabled" class="rbx-input-field rbx-select" id="DayDropdown" tabindex="5" name="birthdayDay">
+                                            <option value="" disabled selected>Day</option>
+                                            @for (var day = 1; day <= 31; day++)
+                                            {
+                                                <option value="@day">@day</option>
+                                            }
+                                        </select>
+                                        <select disabled="@disabled" class="rbx-input-field rbx-select" id="YearDropdown" tabindex="6" name="birthdayYear">
+                                            <option value="" disabled selected>Year</option>
+                                            @for (var year = DateTime.UtcNow.Year - 1; year >= 1916; year--)
+                                            {
+                                                <option value="@year">@year</option>
+                                            }
+                                        </select>
+                                    </div>
+                                </div>
+                                <p id="BirthdayInputValidation" class="rbx-control-label input-validation rbx-text-danger"></p>
+                            </div>
+                        </div>
+
+                        <div class="gender-container">
+                            <div class="rbx-form-group">
+                                <div class="form-control fake-input-lg inline-row gender-row">
+                                    <label>Gender:</label>
+                                    <div class="gender-picker">
+                                        <div id="FemaleButton" class="gender-circle gender-female" tabindex="7" name="genderFemale" data-gender="3">
+                                            <div class="cover-sprite gender female"></div>
+                                        </div>
+                                        <div id="MaleButton" class="gender-circle gender-male selected-gender" tabindex="8" name="genderMale" data-gender="2">
+                                            <div class="cover-sprite gender male"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <input id="GenderInput" type="hidden" name="gender" value="2" />
+                                <p id="GenderInputValidation" class="rbx-control-label input-validation rbx-text-danger"></p>
+                            </div>
+                        </div>
+
+                        @Html.AntiForgeryToken()
+                        <button disabled="@disabled" id="SignupButton" type="button" tabindex="9" class="rbx-btn-primary-md" name="signupSubmit">Sign Up</button>
+                        <noscript>
+                            <input disabled="@disabled" class="rbx-btn-primary-md" type="submit" value="Sign Up" />
+                        </noscript>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <script src="/img/watrbx-signup/js/signup.js?v=7"></script>
+</body>
+</html>
